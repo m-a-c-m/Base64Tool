@@ -1,6 +1,6 @@
-# 🔐 Codificador Base64 Online Gratis — Encode & Decode
+# Base64 Encoder — Free Online Tool
 
-**Free Base64 Encoder & Decoder.** Encode text and files to Base64 or decode Base64 strings instantly in your browser. URL-safe mode, full Unicode support, file encoder, and one-click clipboard copy. No sign-up, no ads, 100% client-side.
+**Base64 Encoder.** Encode and decode Base64 instantly. Full Unicode support, URL-safe mode. No sign-up. No sign-up, no ads, 100% client-side.
 
 🌐 **Demo en vivo / Live demo:** [miguelacm.es/tools/base64](https://miguelacm.es/tools/base64)
 
@@ -13,14 +13,9 @@
 
 ## ✨ Features
 
-- **Codificar en tiempo real / Real-time encode:** Converts text to Base64 instantly as you type, with full Unicode/UTF-8 support
-- **Decodificar / Decode:** Paste any Base64 string to get the original text back immediately
-- **Modo URL-safe / URL-safe mode:** Replaces `+` with `-` and `/` with `_` for safe use in URLs and filenames
-- **Codificar archivos / File encode:** Upload any file and get its Base64 representation ready to embed or transmit
-- **Copiar al portapapeles / Copy to clipboard:** One-click copy of encoded or decoded result
-- **Sin servidor / Zero server:** All processing happens locally — your data never leaves your device
-- **Embebible / Embeddable:** Use it as an iframe on any website
-- **Open source:** MIT license, use it freely
+- **↔️ Both directions:** Encode and decode Base64 instantly as you type.
+- **🌐 URL-safe mode:** Full Unicode support plus URL-safe variant for links.
+- **🔒 100% private:** Encoding happens locally in your browser.
 
 ---
 
@@ -46,15 +41,13 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/base64
 
 ## 📦 Embed on your website
 
-### Iframe (plug & play)
-
 ```html
 <iframe
   src="https://miguelacm.es/embed/base64"
   width="100%"
   height="700"
   style="border:none;border-radius:12px;"
-  title="Codificador Base64 Online — miguelacm.es"
+  title="Base64 Encoder — miguelacm.es"
   loading="lazy"
 ></iframe>
 ```
@@ -63,11 +56,11 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/base64
 
 ```html
 <a href="https://miguelacm.es/tools/base64" target="_blank" rel="noopener">
-  Codificador Base64 gratis por MACM
+  Base64 Encoder — free tool by MACM
 </a>
 ```
 
-> 💡 The link option generates a real backlink that benefits the project. Recommended if your platform supports custom HTML.
+> 💡 The link option generates a real backlink that benefits the project.
 
 ---
 
@@ -75,7 +68,7 @@ NEXT_PUBLIC_EMBED_URL=https://miguelacm.es/embed/base64
 
 | Technology | Version | Purpose |
 |---|---|---|
-| [Next.js](https://nextjs.org) | 16 | React framework + SSG |
+| [Next.js](https://nextjs.org) | 16 | React framework |
 | [TypeScript](https://www.typescriptlang.org) | 5 | Type safety |
 | [Tailwind CSS](https://tailwindcss.com) | 4 | Styling |
 | [react-icons](https://react-icons.github.io/react-icons/) | 5 | Icons |

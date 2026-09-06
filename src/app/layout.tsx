@@ -5,46 +5,18 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://miguelacm.es/tools
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: "Codificador Base64 Gratis Online",
-    template: "%s | Base64 Encoder",
-  },
-  description:
-    "Codifica y decodifica Base64 al instante. Compatible con texto Unicode y URL-safe Base64. Herramienta gratuita, sin registro, 100% en el navegador.",
-  keywords: [
-    "codificador base64",
-    "base64 online",
-    "base64 encoder",
-    "base64 decoder",
-    "encode base64",
-    "decode base64",
-    "base64 gratis",
-    "base64 url safe",
-    "base64 converter",
-    "base64 encode online free",
-  ],
+  title: { default: "Base64 Encoder — Free Online Tool", template: "%s | Base64 Encoder" },
+  description: "Encode and decode Base64 instantly. Full Unicode support, URL-safe mode. No sign-up.",
   authors: [{ name: "Miguel Ángel Colorado Marin", url: "https://miguelacm.es" }],
   creator: "Miguel Ángel Colorado Marin",
-  openGraph: {
-    title: "Codificador Base64 Gratis Online",
-    description:
-      "Codifica y decodifica Base64. Soporte Unicode, URL-safe. Sin registro, gratis. Por MACM.",
-    url: SITE_URL,
-    siteName: "Base64 Encoder — MACM",
-    type: "website",
-    locale: "es_ES",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Codificador Base64 Gratis Online",
-    description: "Codifica y decodifica Base64 gratis. Sin registro. Por MACM · miguelacm.es",
-  },
+  openGraph: { title: "Base64 Encoder — Free Online Tool", description: "Encode and decode Base64 instantly. Full Unicode support, URL-safe mode. No sign-up.", url: SITE_URL, siteName: "Base64 Encoder — MACM", type: "website" },
+  twitter: { card: "summary_large_image", title: "Base64 Encoder — Free Online Tool", description: "Encode and decode Base64 instantly. Full Unicode support, URL-safe mode. No sign-up." },
   robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="en">
       <head>
         <link rel="author" href="https://miguelacm.es" />
         <meta name="author" content="Miguel Ángel Colorado Marin" />
@@ -53,24 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         {children}
         <footer className="pb-8 text-center text-xs text-text-muted/40">
-          ⚡ por{" "}
-          <a
-            href="https://miguelacm.es"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            MACM · miguelacm.es
-          </a>
+          ⚡ by{" "}
+          <a href="https://miguelacm.es" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">MACM · miguelacm.es</a>
           {" · "}
-          <a
-            href="https://github.com/m-a-c-m/Base64Tool"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            Código abierto
-          </a>
+          <a href="https://github.com/m-a-c-m/Base64Tool" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">Open source</a>
         </footer>
       </body>
     </html>
